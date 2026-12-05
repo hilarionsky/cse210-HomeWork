@@ -184,7 +184,7 @@ public class GoalManager
         }
         Console.WriteLine("Goals saved successfully.");
     }
-
+/// Loads goals from a file
     private void LoadGoals()
     {
         Console.Write("What is the filename for the goal file? ");

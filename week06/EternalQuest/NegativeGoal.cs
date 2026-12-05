@@ -4,7 +4,10 @@ public class NegativeGoal : Goal
     : base(name, description, points)
     {
     }
-
+/// <summary>
+    /// Records the event for the negative goal and returns the penalty points.
+    /// </summary>
+    /// <returns>The negative points for the event.</returns>
     public override int RecordEvent()
     {
         return -Math.Abs(GetPoints());

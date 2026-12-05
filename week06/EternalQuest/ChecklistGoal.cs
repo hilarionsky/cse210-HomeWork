@@ -11,7 +11,7 @@ public class ChecklistGoal : Goal
         _bonus = bonus;
         _amountCompleted = amountCompleted;
     }
-
+/// <summary>
     public override int RecordEvent()
     {
         if (_amountCompleted < _target)

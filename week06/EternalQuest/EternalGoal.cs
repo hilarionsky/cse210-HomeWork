@@ -4,7 +4,7 @@ public class EternalGoal : Goal
     : base(name,description, points)
     {
     }
-
+/// records the event for the eternal goal and returns the points earned.
     public override int RecordEvent()
     {
         return GetPoints();
